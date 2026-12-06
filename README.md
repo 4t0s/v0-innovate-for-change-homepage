@@ -7,11 +7,11 @@ This project aims to establish a digital presence for the initiative, communicat
 
 ## Team
 
-Ydyrys Sultan
-github: @Susll1k
+**Sultan**  
+GitHub: [@Susll1k](https://github.com/Susll1k)
 
-Mirasbek Nurasyl
-github: @4t0s
+**Nurasyl**
+GitHub: [@4t0s](https://github.com/4t0s)
 
 ---
 
